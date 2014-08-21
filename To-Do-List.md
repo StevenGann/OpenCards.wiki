@@ -1,0 +1,52 @@
+##To Do:
+
+Things that need to be accomplished are followed by the target version, based on necessity, complexity, and importance.
+
+- 1.0: Essential for basic play
+- 1.1: Would greatly improve quality of gameplay
+- 1.2: Should be included, but not as important as other tasks
+- 2.0: Stretch goal, not even worth considering until every other task has been accomplished
+
+==========
+### Client:
+
+- Implement TCP communication [1.0]
+- Add multiple card scale options [1.0]
+- Implement chat [1.1]
+- Implement client/server deck sharing [1.2]
+- Provide interface to let players participate in booster deck selection process [1.2]
+- Add option for card czar to select a tie [1.1]
+- Improve support for overly long Card text [1.1]
+
+==========
+### Server:
+
+- Implement TCP communication [1.0]
+- Implement core game logic [1.0]
+- Implement chat [1.2]
+- Implement a deck manager [1.1]
+- Implement client/server deck sharing [1.2]
+- Prevent cheating by keeping local record of every client's hand [1.1]
+
+==========
+### Editor:
+
+- Implement loading and merging of deck files [1.0]
+- Replace spreadsheet-style interface with a graphical representation like in the Client [1.2]
+- Add import/export methods for CSV and other common formats used by other social card games [1.1]
+
+==========
+### Core:
+
+- Clean up core classes for efficient serialization [1.0]
+- Devise system for maintaining integrity of deck files, i.e. embedded checksum, encrypted merge history [1.1]
+- Add field to deck files to track number of client/server transactions for pollenation modeling [1.2]
+
+==========
+### General:
+
+- Clean up code documentation [1.1]
+- Move most of the content from this ReadMe to wiki pages [1.1]
+- Finalize log, icon, and Windows Metro tiles [1.1]
+- Overhaul use of the OpenCards.dll library to allow selecting game formats by selecting different DLLs [2.0]
+- Encapsulate all game rules and definitions entirely within the OpenCards.dll library [2.0]
