@@ -51,3 +51,4 @@ Things that need to be accomplished are followed by the target version, based on
 - Finalize log, icon, and Windows Metro tiles [1.1]
 - Overhaul use of the OpenCards.dll library to allow selecting game formats by selecting different DLLs [2.0]
 - Encapsulate all game rules and definitions entirely within the OpenCards.dll library [2.0]
+- Implement shared deck pool between all programs [1.0]
