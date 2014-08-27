@@ -13,7 +13,7 @@ Implement a pure OOP methodology by modeling a real-life situation directly
 
 ### Server Download: Coming Soon!
 
-### Editor Download: Coming Soon!
+### Editor Download: [Editor BETA](https://www.dropbox.com/s/iow2jkhzvi8kfx8/OpenCardsEditor_BETA.zip?dl=0)
 
 =======
 
