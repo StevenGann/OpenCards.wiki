@@ -47,7 +47,11 @@ Things that need to be accomplished are followed by the target version, based on
 ==========
 ### Network:
 
-- Add stuff here
+- Allow for full network communication separate of server logic. [1.0]
+- Add support for Little Endian systems. [1.1]
+- Add extra layers of error checking. [1.1]
+- Add support for ping speed detection. [1.2]
+- Convert all use of TcpClient and TcpListener to simple Sockets. [2.0]
 
 ==========
 ### General:
