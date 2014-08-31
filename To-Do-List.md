@@ -45,6 +45,11 @@ Things that need to be accomplished are followed by the target version, based on
 - Add field to deck files to track number of client/server transactions for pollination modeling [1.2]
 
 ==========
+### Network:
+
+- Add stuff here
+
+==========
 ### General:
 
 - Clean up code documentation [1.1]
