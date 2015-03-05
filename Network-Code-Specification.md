@@ -11,7 +11,7 @@ For greater flexibility later, this overload of SendMessage allows sending the m
 
     public Object GetMessage()
 
-Fetches the oldest message in the buffer/queue, in a first-in-first-out order. 
+Fetches the oldest message in the buffer/queue, in a first-in-first-out order. This message should be a deserialized object if the message is in an expected serialized format. Otherwise, the returned object should be the raw message as a String.
 
 # Fields
 
@@ -19,4 +19,4 @@ Fetches the oldest message in the buffer/queue, in a first-in-first-out order.
 The network address of the server in IP:Port format.
 
     String Credentials
-The username and password of the message sender, delimited by a new line character, i.e. "username**/n**password". If no username or password are needed, use a single space instead. Following this, if neither credentials are needed the network code should expect " **/n** ".
+The username and password of the message sender, delimited by a new line character, i.e. "username**/n**password". If no username or password are needed, use a single space instead.
